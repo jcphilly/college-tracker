@@ -256,6 +256,7 @@ const STATUS_LABEL = {
 };
 
 let state = { colleges: [], baseballNotes: "" };
+let dataLoaded = false;
 let activeFilter = "all";
 let searchQuery = "";
 let saveChain = Promise.resolve();
@@ -314,16 +315,27 @@ async function loadData() {
   setSyncStatus("loading", "loading…");
   try {
     const headers = { "Accept": "application/vnd.github+json" };
-    const res = await fetch(`${API_URL}?ref=${CONFIG.branch}`, { headers, cache: "no-store" });
-    if (res.status === 404) { setSyncStatus("error", "data.json not found in repo yet"); return; }
-    if (!res.ok) { setSyncStatus("error", `load failed (${res.status})`); return; }
-    const json = await res.json();
-    const parsed = JSON.parse(b64DecodeUnicode(json.content));
+    let parsed, source = "GitHub";
+    try {
+      const res = await fetch(`${API_URL}?ref=${CONFIG.branch}`, { headers, cache: "no-store" });
+      if (!res.ok) throw new Error(`GitHub API returned ${res.status}`);
+      const json = await res.json();
+      parsed = JSON.parse(b64DecodeUnicode(json.content));
+    } catch (apiErr) {
+      // GitHub's API allows 60 unauthenticated requests an hour per network.
+      // When it refuses, read the copy of data.json that Pages serves with the site.
+      console.warn("GitHub API load failed, using the site's copy of data.json:", apiErr);
+      const res = await fetch(`data.json?t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) { setSyncStatus("error", `load failed (${res.status})`); return; }
+      parsed = await res.json();
+      source = "site copy";
+    }
     state = {
       colleges: (parsed.colleges || []).map(c => ({ coaches: [], notes: "", estimatedCost: "", teamTwitter: "", rosterSize: null, ncaaDivision: "", conference: "", demonstratedInterest: null, campUpdates: [], openHouseUpdates: [], ...c })),
       baseballNotes: parsed.baseballNotes || ""
     };
-    setSyncStatus("ok", "synced");
+    dataLoaded = true;
+    setSyncStatus("ok", source === "GitHub" ? "synced" : "synced (site copy)");
   } catch (err) {
     console.error(err);
     setSyncStatus("error", "load error (see console)");
@@ -341,6 +353,8 @@ function queueSave(message) {
 async function saveData(message) {
   const password = getPassword();
   if (!password) return;
+  // Never save before the schools have loaded, or the save would replace data.json with an empty list.
+  if (!dataLoaded) { setSyncStatus("error", "not saved: data didn't load"); return; }
   setSyncStatus("loading", "saving…");
   const res = await fetch(WORKER_URL, {
     method: "POST",
