@@ -434,6 +434,61 @@
     {
       "coaches": [
         {
+          "name": "Ryan Horning",
+          "role": "Head Coach",
+          "email": "rhorning@fandm.edu",
+          "phone": "717-358-4530",
+          "twitter": null
+        },
+        {
+          "name": "Matt Riebesell",
+          "role": "Assistant Coach",
+          "email": "mriebese@fandm.edu",
+          "phone": null,
+          "twitter": null
+        },
+        {
+          "name": "Matt Scheuing",
+          "role": "Assistant Coach",
+          "email": "mscheuin@fandm.edu",
+          "phone": "717-358-4530",
+          "twitter": null
+        },
+        {
+          "name": "Nick Millets",
+          "role": "Assistant Coach",
+          "email": "nmillets@fandm.edu",
+          "phone": null,
+          "twitter": null
+        },
+        {
+          "name": "Danny Blugis",
+          "role": "Assistant Coach",
+          "email": null,
+          "phone": null,
+          "twitter": null
+        }
+      ],
+      "notes": "",
+      "estimatedCost": "$60 application fee (TE $45k/yr, replaces other F&M aid; TE application was due 11/15/26)",
+      "teamTwitter": "@FandMBaseball",
+      "rosterSize": 37,
+      "ncaaDivision": "NCAA Division III",
+      "conference": "Centennial Conference",
+      "demonstratedInterest": true,
+      "campUpdates": [],
+      "openHouseUpdates": [],
+      "openHouseDates": "Fall Open House held annually; last dated page is Oct 19, 2024; no fall 2026 date found",
+      "name": "Franklin & Marshall College",
+      "status": "not_started",
+      "portal": "https://www.commonapp.org/explore/franklin-marshall-college/",
+      "deadline": "RD — 1/15",
+      "demonstratedInterestConfidence": "medium",
+      "openHouseDatesConfidence": "low"
+    },
+    {
+      "coaches": [
+        {
           "name": "Frank Catalanotto",
           "role": "Head Coach",
           "email": "frank.j.catalanotto@hofstra.edu",
@@ -558,6 +613,54 @@
       "deadline": "RD — 1/5",
       "demonstratedInterestConfidence": "medium",
       "openHouseDatesConfidence": "medium"
+    },
+    {
+      "coaches": [
+        {
+          "name": "Sean Leary",
+          "role": "Head Coach",
+          "email": "spl3@lehigh.edu",
+          "phone": "610-758-4315",
+          "twitter": null
+        },
+        {
+          "name": "Pat Knight",
+          "role": "Associate Head Coach/Recruiting Coordinator",
+          "email": "pak422@lehigh.edu",
+          "phone": "610-758-4315",
+          "twitter": null
+        },
+        {
+          "name": "Zac Cronk",
+          "role": "Assistant Coach",
+          "email": "zac325@lehigh.edu",
+          "phone": null,
+          "twitter": null
+        },
+        {
+          "name": "Justin Butler",
+          "role": "Assistant Coach",
+          "email": "jmb225@lehigh.edu",
+          "phone": null,
+          "twitter": null
+        }
+      ],
+      "notes": "",
+      "estimatedCost": "$75 application fee",
+      "teamTwitter": "@LehighBaseball",
+      "rosterSize": 39,
+      "ncaaDivision": "NCAA Division I",
+      "conference": "Patriot League",
+      "demonstratedInterest": true,
+      "campUpdates": [],
+      "openHouseUpdates": [],
+      "openHouseDates": "Fall Open Houses and \"Hawktober\" listed on Visits & Tours page, but no 2026 dates posted; daily info sessions + tours by registration",
+      "name": "Lehigh University",
+      "status": "not_started",
+      "portal": "https://commonapp.org/explore/lehigh-university",
+      "deadline": "RD — 1/1",
+      "demonstratedInterestConfidence": "medium",
+      "openHouseDatesConfidence": "low"
     },
     {
       "coaches": [],
