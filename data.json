@@ -3,54 +3,6 @@
     {
       "coaches": [
         {
-          "name": "Matt Noone",
-          "role": "Head Coach",
-          "email": "mnoone@babson.edu",
-          "phone": "(781) 239-5823",
-          "twitter": ""
-        },
-        {
-          "name": "Bruce Ginsberg",
-          "role": "Assistant Coach",
-          "email": "bginsberg@babson.edu",
-          "phone": "(617) 510-8467",
-          "twitter": null
-        },
-        {
-          "name": "Norm Govoni",
-          "role": "Assistant Coach",
-          "email": "govoni@babson.edu",
-          "phone": "(781) 239-4335",
-          "twitter": ""
-        },
-        {
-          "name": "Mitchell Holmes",
-          "role": "Assistant Coach",
-          "email": "mholmes1@babson.edu",
-          "phone": null,
-          "twitter": ""
-        }
-      ],
-      "notes": "The Babson education prepares students to think and act entrepreneurially, preparing them for careers across a variety of industries including business, entrepreneurship, social innovation, and more. Tell us about your interest in studying business, including any relevant experience you have or what your career aspirations are, and how you feel Babson can help prepare you to make an impact in your chosen field of business. (Max 500 words)  \n\nWe invite you to submit your answer in either essay OR video format. If you choose to submit a video, please limit your response to a 1-minute video, which can be submitted via a shared link to YouTube or another video hosting website. Please ensure your video is set to public and is accessible to the Admission Committee.",
-      "estimatedCost": "61k - 60k, $75 application fee (TE Full Tuition)",
-      "teamTwitter": "@BabsonBaseball",
-      "rosterSize": 34,
-      "ncaaDivision": "NCAA Division III",
-      "conference": "NEWMAC",
-      "demonstratedInterest": true,
-      "campUpdates": [],
-      "openHouseUpdates": [],
-      "openHouseDates": "No confirmed fall 2026 date — rolling \"Visit & Engage\" preview days/info sessions, not a single dated event",
-      "name": "Babson College",
-      "status": "not_started",
-      "portal": "https://www.commonapp.org/explore/babson-college/",
-      "deadline": "RD — 1/3",
-      "demonstratedInterestConfidence": "user-edited",
-      "openHouseDatesConfidence": "low"
-    },
-    {
-      "coaches": [
-        {
           "name": "Scott Heather",
           "role": "Head Coach",
           "email": "sheather@bucknell.edu",

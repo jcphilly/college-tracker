@@ -14,6 +14,7 @@
     --text-dim: #9aa2b1;
     --accent: #5b8def;
     --not-started: #4b5563;
+    --not-started-border: #facc15;
     --in-progress: #d97706;
     --submitted: #2563eb;
     --decision: #16a34a;
@@ -49,6 +50,7 @@
     --bg: #f5f6f8; --card: #ffffff; --card-border: #e2e5eb;
     --text: #1b1e27; --text-dim: #5c6270; --accent: #2563eb;
     --submitted: #2563eb; --decision: #16a34a;
+    --not-started-border: #ca8a04;
   }
   :root[data-mode="light"][data-theme="warm"] {
     --bg: #f7f5ef; --card: #ffffff; --card-border: #e8e0cf;
@@ -115,6 +117,7 @@
 
   .college-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-bottom: 32px; }
   .college-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 10px; padding: 12px; }
+  .college-card.is-not-started { border: 2px solid var(--not-started-border); padding: 11px; }
   .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 6px; }
   .college-name { font-weight: 600; font-size: var(--fs-md); }
   .field-row { display: flex; gap: 6px; font-size: var(--fs-sm); margin-bottom: 3px; color: var(--text-dim); flex-wrap: wrap; }
@@ -199,7 +202,7 @@
   <div class="top-bar">
     <div>
       <h1>Logan's College Application Tracker</h1>
-      <div class="sub">26 schools &middot; synced via GitHub &middot; click a status badge to cycle it, click text to edit</div>
+      <div class="sub">25 schools &middot; synced via GitHub &middot; click a status badge to cycle it, click text to edit</div>
     </div>
     <div class="top-bar-controls">
       <span class="sync-status" id="syncStatus">loading…</span>
@@ -570,7 +573,7 @@ function renderUpdateRow(list, item, idx, editable, namePlaceholder, removeMessa
 
 function renderCard(college, editable) {
   const card = document.createElement("div");
-  card.className = "college-card";
+  card.className = "college-card" + (college.status === "not_started" ? " is-not-started" : "");
 
   const head = document.createElement("div");
   head.className = "card-head";
