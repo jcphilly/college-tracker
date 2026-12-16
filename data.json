@@ -560,15 +560,7 @@
       "openHouseDatesConfidence": "medium"
     },
     {
-      "coaches": [
-        {
-          "name": "Ryan Forrest",
-          "role": "Robert H.B. Baldwin '42 Head Coach of Baseball",
-          "email": "tigerbaseball@princeton.edu",
-          "phone": "609-258-5059",
-          "twitter": "@CoachForrest14"
-        }
-      ],
+      "coaches": [],
       "notes": "",
       "estimatedCost": "27k, $75 application fee",
       "teamTwitter": "@PUTigerBaseball",
