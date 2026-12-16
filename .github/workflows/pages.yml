@@ -10,15 +10,14 @@ permissions:
   pages: write
   id-token: write
 
+# Every tracker edit is a commit, so pushes often land seconds apart.
+# Only the newest one needs to deploy.
 concurrency:
   group: "pages"
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -29,6 +28,25 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "."
+
+  # Deploy runs in its own job, and retries once. GitHub sometimes doesn't
+  # list a just-uploaded artifact yet, which fails with
+  # 'No artifacts named "github-pages" were found'.
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - name: Deploy to GitHub Pages (retry)
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
