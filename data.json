@@ -79,7 +79,7 @@
           "twitter": null
         }
       ],
-      "notes": "Mid March Decision",
+      "notes": "",
       "estimatedCost": "56k - 45k, $50 application fee",
       "teamTwitter": "@Bucknell_BB",
       "rosterSize": 34,
@@ -181,7 +181,7 @@
           "twitter": ""
         }
       ],
-      "notes": "Mid March Decision",
+      "notes": "schedule interview",
       "estimatedCost": "50k - 68k (Grants may be reduced), $60 application fee (TE Full Tuition)",
       "teamTwitter": "@HCrossBaseball",
       "rosterSize": 34,
@@ -235,7 +235,7 @@
           "twitter": null
         }
       ],
-      "notes": "Late March Decision",
+      "notes": "https://admissions.dickinson.edu/portal/Parent?tab=home",
       "estimatedCost": "53k - 45k, $0 application fee",
       "teamTwitter": "@DSonBaseball",
       "rosterSize": 40,
@@ -601,7 +601,7 @@
       "openHouseUpdates": [],
       "openHouseDates": "Fall Open Houses and \"Hawktober\" listed on Visits & Tours page, but no 2026 dates posted; daily info sessions + tours by registration",
       "name": "Lehigh University",
-      "status": "not_started",
+      "status": "in_progress",
       "portal": "https://commonapp.org/explore/lehigh-university",
       "deadline": "RD — 1/1",
       "demonstratedInterestConfidence": "medium",
@@ -1306,7 +1306,7 @@
           "twitter": null
         }
       ],
-      "notes": "1. Academic Interests: Students at Yale have time to explore their academic interests before committing to one or more major fields of study. Many students either modify their original academic direction or change their minds entirely. As of this moment, what academic areas seem to fit your interests or goals most comfortably? Please indicate up to three: Computer Science & Mathematics, Electrical Engineering & Computer Science, Computer Science. Tell us about a topic or idea that excites you and is related to one or more academic areas you selected above. Why are you drawn to it?  (Max 200 words)\n\n2. Short Takes (35 words each): \n\n1. If you could teach any college course, write a book, or create an original piece of art of any kind, what would it be?\n\n   After being diagnosed with ADHD in my freshman year, I began to better understand the challenges I faced with organization, time management, and keeping up with schoolwork. Working with my counselor and advisor, Janet Heed, was an important part of learning how to manage these difficulties. She connected me with resources such as the Enrichment Learning Center (ELC), where I found support in developing better academic habits, and continually encouraged me to push myself.    Over time, I have become more intentional about managing my workload, staying organized, and taking responsibility for my learning. Although my GPA may not fully reflect my academic abilities, I have made meaningful progress while taking on increasingly rigorous coursework. These experiences have taught me how to seek out support, adapt to challenges, and continue improving, and I feel better prepared to meet the demands of college.\n2. What is one aspect of yourself that you hope to grow or develop during college?\n\n3. What is something about you that is not included anywhere else in your application?\n\nPlease respond to one of the following prompts in 400 words or fewer. \n\n1. Reflect on a time you discussed an issue important to you with someone holding an opposing view. Why did you find the experience meaningful?\n\n2. Reflect on your membership in a community to which you feel connected. Why is this community meaningful to you? You may define community however you like.\n\n3. Reflect on an element of your personal experience that you feel will enrich your college. How has it shaped you?",
+      "notes": "1. Academic Interests: Students at Yale have time to explore their academic interests before committing to one or more major fields of study. Many students either modify their original academic direction or change their minds entirely. As of this moment, what academic areas seem to fit your interests or goals most comfortably? Please indicate up to three: Computer Science & Mathematics, Electrical Engineering & Computer Science, Computer Science. Tell us about a topic or idea that excites you and is related to one or more academic areas you selected above. Why are you drawn to it?  (Max 200 words)\n\n2. Short Takes (35 words each): \n\n1. If you could teach any college course, write a book, or create an original piece of art of any kind, what would it be?\n\nIf I could teach any college course, it would be Financial Machine Learning, where students use real market data to build models for trading, risk, and fraud detection while exploring the ethical and regulatory challenges of algorithmic financial decision-making.\n\n2. What is one aspect of yourself that you hope to grow or develop during college?\n\n3. What is something about you that is not included anywhere else in your application?\n\nPlease respond to one of the following prompts in 400 words or fewer. \n\n1. Reflect on a time you discussed an issue important to you with someone holding an opposing view. Why did you find the experience meaningful?\n\n2. Reflect on your membership in a community to which you feel connected. Why is this community meaningful to you? You may define community however you like.\n\n3. Reflect on an element of your personal experience that you feel will enrich your college. How has it shaped you?",
       "estimatedCost": "43k, $80 application fee",
       "teamTwitter": "@YaleBaseball",
       "rosterSize": 31,
@@ -1324,7 +1324,7 @@
       "openHouseDates": "No general open house for prospective applicants — daily weekday info sessions (~30 min, 10:30am, extra 1pm on peak days) + tours by reservation; \"Bulldog Days\" (April) is admitted-students-only",
       "name": "Yale University",
       "status": "not_started",
-      "portal": "https://apps.admissions.yale.edu/apply/form?id=d4a61ce1-b546-4998-9979-2385114ce9f3",
+      "portal": "https://www.commonapp.org/explore/yale-university/",
       "deadline": "RD — 1/2",
       "demonstratedInterestConfidence": "high",
       "openHouseDatesConfidence": "medium"
